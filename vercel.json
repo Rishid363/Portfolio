@@ -1,5 +1,7 @@
 {
-  "buildCommand": "npm run build",
+  "buildCommand": "npm ci && npm run build",
   "outputDirectory": "build",
-  "framework": "react"
+  "framework": "react",
+  "nodeVersion": "18.x",
+  "installCommand": "npm ci"
 }
